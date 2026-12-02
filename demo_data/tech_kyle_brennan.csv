@@ -1,0 +1,13 @@
+Kyle Brennan,,,,,
+APPOINTMENTS,,,,,
+Time,Customer,Vehicle,Advisor,Concern,Status
+8:00 AM,Peter Okafor,2022 Chevrolet Tahoe,James,Oil service and multipoint inspection,Open RO
+11:00 AM,Susan Merritt,2021 Ford F-150,David,Transmission fluid service,Waiting
+3:00 PM,Brian Kessler,2023 Chevrolet Silverado 2500,Sarah,Recall - software update,Scheduled
+CARRYOVERS,,,,,
+Date,Customer,Vehicle,Concern,Status
+None currently,,,,,
+PARTS HERE - WORK NEEDS COMPLETE,,,,,
+RO #,Customer,Vehicle,Part,Note
+78455,Susan Merritt,2021 Ford F-150,Transmission filter kit,On the shelf - vehicle waiting
+TOTALS,,,,,

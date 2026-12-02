@@ -1,0 +1,13 @@
+Devon Pierce,,,,,
+APPOINTMENTS,,,,,
+Time,Customer,Vehicle,Advisor,Concern,Status
+7:30 AM,Laura Bennett,2020 Chevrolet Blazer,David,Tire rotation and brake inspection,Arrived
+9:45 AM,Michael Tran,2022 Chevrolet Equinox,James,A/C not cooling - diagnostics,In Shop
+1:00 PM,Monica Ruiz,2018 Chevrolet Impala,Sarah,Oil service,Complete
+CARRYOVERS,,,,,
+Date,Customer,Vehicle,Concern,Status
+"Tue, Dec 1, 2026",Nancy Alvarez,2021 Chevrolet Traverse,A/C compressor replacement - finishing today,In Shop
+PARTS HERE - WORK NEEDS COMPLETE,,,,,
+RO #,Customer,Vehicle,Part,Note
+78461,Michael Tran,2022 Chevrolet Equinox,A/C condenser,Arrived this morning
+TOTALS,,,,,
